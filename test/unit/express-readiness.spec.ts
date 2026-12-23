@@ -94,7 +94,7 @@ describe('express wallet initiation', () => {
     const store = new Vuex.Store({ modules: { cart: {
       namespaced: true,
       state: {
-        cartServerToken: 'quote', cartServerLastTotalsSyncDate: 1, platformTotals: totals, hasTotalsRefreshFailed: false,
+        cartServerToken: 'quote', cartServerLastTotalsSyncDate: 1, platformTotals: totals, hasTotalsRefreshFailed: false, connectionPromises: [],
         cartItems: [{ server_item_id: 7, qty: 1 }], itemsAfterPlatformTotals: { 7: { item_id: 7, qty: 1 } }
       },
       getters: {
